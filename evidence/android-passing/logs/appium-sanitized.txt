@@ -1,0 +1,15 @@
+Allowlisted startup and successful session excerpts. Session and driver identifiers, request bodies, and host paths are omitted.
+
+2026-12-07 09:48:58:184 - [Appium] Welcome to Appium v4.0.2
+2026-12-07 09:48:58:528 - [HTTP] Appium REST http interface listener started on http://127.0.0.1:4723
+2026-12-07 09:48:58:528 - [Appium]   - uiautomator2@10.6.0 (automationName 'UiAutomator2')
+2026-12-07 09:50:15:004 - New AndroidUiautomator2Driver session created successfully [identifier omitted]
+2026-12-07 09:50:15:020 - [HTTP] <-- POST /session 200 3522 ms - 1052
+2026-12-07 09:50:19:961 - New AndroidUiautomator2Driver session created successfully [identifier omitted]
+2026-12-07 09:50:19:972 - [HTTP] <-- POST /session 200 2162 ms - 1052
+2026-12-07 09:50:25:364 - New AndroidUiautomator2Driver session created successfully [identifier omitted]
+2026-12-07 09:50:25:372 - [HTTP] <-- POST /session 200 2249 ms - 1052
+2026-12-07 09:50:37:338 - New AndroidUiautomator2Driver session created successfully [identifier omitted]
+2026-12-07 09:50:37:345 - [HTTP] <-- POST /session 200 2273 ms - 1052
+2026-12-07 09:50:48:692 - New AndroidUiautomator2Driver session created successfully [identifier omitted]
+2026-12-07 09:50:48:704 - [HTTP] <-- POST /session 200 2407 ms - 1052

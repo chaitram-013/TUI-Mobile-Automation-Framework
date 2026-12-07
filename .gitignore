@@ -1,0 +1,11 @@
+/target/
+/TUIChallengeApp.apk
+/TUIChallengeApp.zip
+/.appium/
+/node_modules/
+/ci-validation.log
+.env
+.env.*
+/.idea/
+*.iml
+.DS_Store

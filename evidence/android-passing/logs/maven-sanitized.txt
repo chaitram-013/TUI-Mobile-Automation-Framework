@@ -1,0 +1,54 @@
+Allowlisted excerpts from the final Maven log.
+
+[INFO] Compiling 12 source files with javac [debug release 21] to target/test-classes
+[INFO] Running com.tui.qa.runner.AssessmentTest
+Scenario: Empty submission shows all required-field errors # classpath:features/assessment.feature:4
+INFO: Starting scenario: Empty submission shows all required-field errors
+  ✔ Given the login form is open                           # com.tui.qa.glue.AssessmentSteps.openLogin()
+  ✔ When I submit the login form                           # com.tui.qa.glue.AssessmentSteps.submit()
+  ✔ Then all three fields show the required error          # com.tui.qa.glue.AssessmentSteps.requiredErrors()
+INFO: Scenario ended: Empty submission shows all required-field errors (PASSED)
+Scenario: Password visibility toggles without changing the value # classpath:features/assessment.feature:10
+INFO: Starting scenario: Password visibility toggles without changing the value
+  ✔ Given the login form is open                                 # com.tui.qa.glue.AssessmentSteps.openLogin()
+  ✔ When I enter the synthetic password                          # com.tui.qa.glue.AssessmentSteps.enterPassword()
+  ✔ Then the password is masked                                  # com.tui.qa.glue.AssessmentSteps.passwordMasked()
+  ✔ When I toggle password visibility                            # com.tui.qa.glue.AssessmentSteps.togglePassword()
+  ✔ Then the synthetic password is displayed                     # com.tui.qa.glue.AssessmentSteps.passwordDisplayed()
+  ✔ When I toggle password visibility                            # com.tui.qa.glue.AssessmentSteps.togglePassword()
+  ✔ Then the password is masked                                  # com.tui.qa.glue.AssessmentSteps.passwordMasked()
+INFO: Scenario ended: Password visibility toggles without changing the value (PASSED)
+Scenario: Cancel discards a date and Confirm saves it          # classpath:features/assessment.feature:20
+INFO: Starting scenario: Cancel discards a date and Confirm saves it
+  ✔ Given the login form is open                               # com.tui.qa.glue.AssessmentSteps.openLogin()
+  ✔ When I enter the leap-day date in the date picker          # com.tui.qa.glue.AssessmentSteps.enterDate()
+  ✔ And I cancel the date picker                               # com.tui.qa.glue.AssessmentSteps.cancelDate()
+  ✔ Then the date picker closes and the birth date stays empty # com.tui.qa.glue.AssessmentSteps.birthDateEmpty()
+  ✔ When I enter the leap-day date in the date picker          # com.tui.qa.glue.AssessmentSteps.enterDate()
+  ✔ And I confirm the date picker                              # com.tui.qa.glue.AssessmentSteps.confirmDate()
+  ✔ Then the date picker closes and the birth date is saved    # com.tui.qa.glue.AssessmentSteps.birthDateSaved()
+INFO: Scenario ended: Cancel discards a date and Confirm saves it (PASSED)
+Scenario: Completed form opens results and Back restores entered values # classpath:features/assessment.feature:30
+INFO: Starting scenario: Completed form opens results and Back restores entered values
+  ✔ Given the login form is open                                        # com.tui.qa.glue.AssessmentSteps.openLogin()
+  ✔ When I complete and submit the login form                           # com.tui.qa.glue.AssessmentSteps.completeAndSubmit()
+  ✔ Then All shows the first expected offer and price                   # com.tui.qa.glue.AssessmentSteps.allOffer()
+  ✔ When I go back from the results                                     # com.tui.qa.glue.AssessmentSteps.goBack()
+  ✔ Then the login form retains the submitted values                    # com.tui.qa.glue.AssessmentSteps.retainedValues()
+INFO: Scenario ended: Completed form opens results and Back restores entered values (PASSED)
+Scenario: Results tabs change the displayed offers         # classpath:features/assessment.feature:38
+INFO: Starting scenario: Results tabs change the displayed offers
+  ✔ Given I have submitted the completed login form        # com.tui.qa.glue.AssessmentSteps.completeAndSubmit()
+  ✔ When I select Hotels                                   # com.tui.qa.glue.AssessmentSteps.selectCategory(java.lang.String)
+  ✔ Then Hotels shows the first expected offer             # com.tui.qa.glue.AssessmentSteps.hotelsOffer()
+  ✔ When I select Holidays                                 # com.tui.qa.glue.AssessmentSteps.selectCategory(java.lang.String)
+  ✔ Then Holidays shows the first expected offer and price # com.tui.qa.glue.AssessmentSteps.holidaysOffer()
+  ✔ When I scroll down in the results                      # com.tui.qa.glue.AssessmentSteps.scrollDown()
+  ✔ Then the second Holiday offer is displayed             # com.tui.qa.glue.AssessmentSteps.secondHolidayOffer()
+  ✔ When I select All                                      # com.tui.qa.glue.AssessmentSteps.selectCategory(java.lang.String)
+  ✔ Then All shows the first expected offer and price      # com.tui.qa.glue.AssessmentSteps.allOffer()
+INFO: Scenario ended: Results tabs change the displayed offers (PASSED)
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 53.25 s -- in com.tui.qa.runner.AssessmentTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS
+[INFO] Total time:  54.660 s

@@ -1,0 +1,13 @@
+{
+  "username": "qa.phase2",
+  "password": "TuiSample42",
+  "birthDateDigits": "02292000",
+  "birthDateDisplay": "2000-02-29",
+  "requiredError": "Required",
+  "allFirstName": "Hotel: H10 London Waterloo",
+  "allFirstPrice": "$1,280",
+  "hotelsFirstName": "H10 London Waterloo",
+  "holidaysFirstName": "Riu Madeira",
+  "holidaysFirstPrice": "$3,060",
+  "holidaysSecondName": "Pestana Vila Lido Madeira"
+}

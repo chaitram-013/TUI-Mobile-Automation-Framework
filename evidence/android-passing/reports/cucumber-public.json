@@ -1,0 +1,608 @@
+[
+  {
+    "line": 1,
+    "uri": "classpath:features/assessment.feature",
+    "id": "tui-login-and-offer-browsing",
+    "keyword": "Feature",
+    "name": "TUI login and offer browsing",
+    "description": "",
+    "elements": [
+      {
+        "start_timestamp": "2026-12-07T09:50:11.140Z",
+        "line": 4,
+        "id": "tui-login-and-offer-browsing;empty-submission-shows-all-required-field-errors",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "name": "Empty submission shows all required-field errors",
+        "description": "",
+        "steps": [
+          {
+            "keyword": "Given ",
+            "line": 5,
+            "match": {
+              "location": "com.tui.qa.glue.AssessmentSteps.openLogin()"
+            },
+            "name": "the login form is open",
+            "result": {
+              "duration": 1486598000,
+              "status": "passed"
+            }
+          },
+          {
+            "keyword": "When ",
+            "line": 6,
+            "match": {
+              "location": "com.tui.qa.glue.AssessmentSteps.submit()"
+            },
+            "name": "I submit the login form",
+            "result": {
+              "duration": 716916000,
+              "status": "passed"
+            }
+          },
+          {
+            "keyword": "Then ",
+            "line": 7,
+            "match": {
+              "location": "com.tui.qa.glue.AssessmentSteps.requiredErrors()"
+            },
+            "name": "all three fields show the required error",
+            "result": {
+              "duration": 101545000,
+              "status": "passed"
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "com.tui.qa.glue.ScenarioHooks.start(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "duration": 3885704000,
+              "status": "passed"
+            }
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "com.tui.qa.glue.ScenarioHooks.finish(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "duration": 286250000,
+              "status": "passed"
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@login"
+          },
+          {
+            "name": "@validation"
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2026-12-07T09:50:17.631Z",
+        "line": 10,
+        "id": "tui-login-and-offer-browsing;password-visibility-toggles-without-changing-the-value",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "name": "Password visibility toggles without changing the value",
+        "description": "",
+        "steps": [
+          {
+            "keyword": "Given ",
+            "line": 11,
+            "match": {
+              "location": "com.tui.qa.glue.AssessmentSteps.openLogin()"
+            },
+            "name": "the login form is open",
+            "result": {
+              "duration": 1508154000,
+              "status": "passed"
+            }
+          },
+          {
+            "keyword": "When ",
+            "line": 12,
+            "match": {
+              "location": "com.tui.qa.glue.AssessmentSteps.enterPassword()"
+            },
+            "name": "I enter the synthetic password",
+            "result": {
+              "duration": 41236000,
+              "status": "passed"
+            }
+          },
+          {
+            "keyword": "Then ",
+            "line": 13,
+            "match": {
+              "location": "com.tui.qa.glue.AssessmentSteps.passwordMasked()"
+            },
+            "name": "the password is masked",
+            "result": {
+              "duration": 211966000,
+              "status": "passed"
+            }
+          },
+          {
+            "keyword": "When ",
+            "line": 14,
+            "match": {
+              "location": "com.tui.qa.glue.AssessmentSteps.togglePassword()"
+            },
+            "name": "I toggle password visibility",
+            "result": {
+              "duration": 667521000,
+              "status": "passed"
+            }
+          },
+          {
+            "keyword": "Then ",
+            "line": 15,
+            "match": {
+              "location": "com.tui.qa.glue.AssessmentSteps.passwordDisplayed()"
+            },
+            "name": "the synthetic password is displayed",
+            "result": {
+              "duration": 59446000,
+              "status": "passed"
+            }
+          },
+          {
+            "keyword": "When ",
+            "line": 16,
+            "match": {
+              "location": "com.tui.qa.glue.AssessmentSteps.togglePassword()"
+            },
+            "name": "I toggle password visibility",
+            "result": {
+              "duration": 61987000,
+              "status": "passed"
+            }
+          },
+          {
+            "keyword": "Then ",
+            "line": 17,
+            "match": {
+              "location": "com.tui.qa.glue.AssessmentSteps.passwordMasked()"
+            },
+            "name": "the password is masked",
+            "result": {
+              "duration": 153946000,
+              "status": "passed"
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "com.tui.qa.glue.ScenarioHooks.start(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "duration": 2342663000,
+              "status": "passed"
+            }
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "com.tui.qa.glue.ScenarioHooks.finish(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "duration": 250059000,
+              "status": "passed"
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@login"
+          },
+          {
+            "name": "@password"
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2026-12-07T09:50:22.934Z",
+        "line": 20,
+        "id": "tui-login-and-offer-browsing;cancel-discards-a-date-and-confirm-saves-it",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "name": "Cancel discards a date and Confirm saves it",
+        "description": "",
+        "steps": [
+          {
+            "keyword": "Given ",
+            "line": 21,
+            "match": {
+              "location": "com.tui.qa.glue.AssessmentSteps.openLogin()"
+            },
+            "name": "the login form is open",
+            "result": {
+              "duration": 1511304000,
+              "status": "passed"
+            }
+          },
+          {
+            "keyword": "When ",
+            "line": 22,
+            "match": {
+              "location": "com.tui.qa.glue.AssessmentSteps.enterDate()"
+            },
+            "name": "I enter the leap-day date in the date picker",
+            "result": {
+              "duration": 3091960000,
+              "status": "passed"
+            }
+          },
+          {
+            "keyword": "And ",
+            "line": 23,
+            "match": {
+              "location": "com.tui.qa.glue.AssessmentSteps.cancelDate()"
+            },
+            "name": "I cancel the date picker",
+            "result": {
+              "duration": 817930000,
+              "status": "passed"
+            }
+          },
+          {
+            "keyword": "Then ",
+            "line": 24,
+            "match": {
+              "location": "com.tui.qa.glue.AssessmentSteps.birthDateEmpty()"
+            },
+            "name": "the date picker closes and the birth date stays empty",
+            "result": {
+              "duration": 25657000,
+              "status": "passed"
+            }
+          },
+          {
+            "keyword": "When ",
+            "line": 25,
+            "match": {
+              "location": "com.tui.qa.glue.AssessmentSteps.enterDate()"
+            },
+            "name": "I enter the leap-day date in the date picker",
+            "result": {
+              "duration": 2988825000,
+              "status": "passed"
+            }
+          },
+          {
+            "keyword": "And ",
+            "line": 26,
+            "match": {
+              "location": "com.tui.qa.glue.AssessmentSteps.confirmDate()"
+            },
+            "name": "I confirm the date picker",
+            "result": {
+              "duration": 755897000,
+              "status": "passed"
+            }
+          },
+          {
+            "keyword": "Then ",
+            "line": 27,
+            "match": {
+              "location": "com.tui.qa.glue.AssessmentSteps.birthDateSaved()"
+            },
+            "name": "the date picker closes and the birth date is saved",
+            "result": {
+              "duration": 29113000,
+              "status": "passed"
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "com.tui.qa.glue.ScenarioHooks.start(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "duration": 2439347000,
+              "status": "passed"
+            }
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "com.tui.qa.glue.ScenarioHooks.finish(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "duration": 283528000,
+              "status": "passed"
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@login"
+          },
+          {
+            "name": "@datePicker"
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2026-12-07T09:50:34.883Z",
+        "line": 30,
+        "id": "tui-login-and-offer-browsing;completed-form-opens-results-and-back-restores-entered-values",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "name": "Completed form opens results and Back restores entered values",
+        "description": "",
+        "steps": [
+          {
+            "keyword": "Given ",
+            "line": 31,
+            "match": {
+              "location": "com.tui.qa.glue.AssessmentSteps.openLogin()"
+            },
+            "name": "the login form is open",
+            "result": {
+              "duration": 1535404000,
+              "status": "passed"
+            }
+          },
+          {
+            "keyword": "When ",
+            "line": 32,
+            "match": {
+              "location": "com.tui.qa.glue.AssessmentSteps.completeAndSubmit()"
+            },
+            "name": "I complete and submit the login form",
+            "result": {
+              "duration": 4650849000,
+              "status": "passed"
+            }
+          },
+          {
+            "keyword": "Then ",
+            "line": 33,
+            "match": {
+              "location": "com.tui.qa.glue.AssessmentSteps.allOffer()"
+            },
+            "name": "All shows the first expected offer and price",
+            "result": {
+              "duration": 119258000,
+              "status": "passed"
+            }
+          },
+          {
+            "keyword": "When ",
+            "line": 34,
+            "match": {
+              "location": "com.tui.qa.glue.AssessmentSteps.goBack()"
+            },
+            "name": "I go back from the results",
+            "result": {
+              "duration": 1046809000,
+              "status": "passed"
+            }
+          },
+          {
+            "keyword": "Then ",
+            "line": 35,
+            "match": {
+              "location": "com.tui.qa.glue.AssessmentSteps.retainedValues()"
+            },
+            "name": "the login form retains the submitted values",
+            "result": {
+              "duration": 879490000,
+              "status": "passed"
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "com.tui.qa.glue.ScenarioHooks.start(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "duration": 2463428000,
+              "status": "passed"
+            }
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "com.tui.qa.glue.ScenarioHooks.finish(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "duration": 269589000,
+              "status": "passed"
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@login"
+          },
+          {
+            "name": "@smoke"
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2026-12-07T09:50:45.857Z",
+        "line": 38,
+        "id": "tui-login-and-offer-browsing;results-tabs-change-the-displayed-offers",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "name": "Results tabs change the displayed offers",
+        "description": "",
+        "steps": [
+          {
+            "keyword": "Given ",
+            "line": 39,
+            "match": {
+              "location": "com.tui.qa.glue.AssessmentSteps.completeAndSubmit()"
+            },
+            "name": "I have submitted the completed login form",
+            "result": {
+              "duration": 6310932000,
+              "status": "passed"
+            }
+          },
+          {
+            "keyword": "When ",
+            "line": 40,
+            "match": {
+              "location": "com.tui.qa.glue.AssessmentSteps.selectCategory(java.lang.String)",
+              "arguments": [
+                {
+                  "val": "Hotels",
+                  "offset": 9
+                }
+              ]
+            },
+            "name": "I select Hotels",
+            "result": {
+              "duration": 652301000,
+              "status": "passed"
+            }
+          },
+          {
+            "keyword": "Then ",
+            "line": 41,
+            "match": {
+              "location": "com.tui.qa.glue.AssessmentSteps.hotelsOffer()"
+            },
+            "name": "Hotels shows the first expected offer",
+            "result": {
+              "duration": 72892000,
+              "status": "passed"
+            }
+          },
+          {
+            "keyword": "When ",
+            "line": 42,
+            "match": {
+              "location": "com.tui.qa.glue.AssessmentSteps.selectCategory(java.lang.String)",
+              "arguments": [
+                {
+                  "val": "Holidays",
+                  "offset": 9
+                }
+              ]
+            },
+            "name": "I select Holidays",
+            "result": {
+              "duration": 96723000,
+              "status": "passed"
+            }
+          },
+          {
+            "keyword": "Then ",
+            "line": 43,
+            "match": {
+              "location": "com.tui.qa.glue.AssessmentSteps.holidaysOffer()"
+            },
+            "name": "Holidays shows the first expected offer and price",
+            "result": {
+              "duration": 179060000,
+              "status": "passed"
+            }
+          },
+          {
+            "keyword": "When ",
+            "line": 44,
+            "match": {
+              "location": "com.tui.qa.glue.AssessmentSteps.scrollDown()"
+            },
+            "name": "I scroll down in the results",
+            "result": {
+              "duration": 1665243000,
+              "status": "passed"
+            }
+          },
+          {
+            "keyword": "Then ",
+            "line": 45,
+            "match": {
+              "location": "com.tui.qa.glue.AssessmentSteps.secondHolidayOffer()"
+            },
+            "name": "the second Holiday offer is displayed",
+            "result": {
+              "duration": 60942000,
+              "status": "passed"
+            }
+          },
+          {
+            "keyword": "When ",
+            "line": 46,
+            "match": {
+              "location": "com.tui.qa.glue.AssessmentSteps.selectCategory(java.lang.String)",
+              "arguments": [
+                {
+                  "val": "All",
+                  "offset": 9
+                }
+              ]
+            },
+            "name": "I select All",
+            "result": {
+              "duration": 537008000,
+              "status": "passed"
+            }
+          },
+          {
+            "keyword": "Then ",
+            "line": 47,
+            "match": {
+              "location": "com.tui.qa.glue.AssessmentSteps.allOffer()"
+            },
+            "name": "All shows the first expected offer and price",
+            "result": {
+              "duration": 121840000,
+              "status": "passed"
+            }
+          }
+        ],
+        "before": [
+          {
+            "match": {
+              "location": "com.tui.qa.glue.ScenarioHooks.start(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "duration": 2849259000,
+              "status": "passed"
+            }
+          }
+        ],
+        "after": [
+          {
+            "match": {
+              "location": "com.tui.qa.glue.ScenarioHooks.finish(io.cucumber.java.Scenario)"
+            },
+            "result": {
+              "duration": 295313000,
+              "status": "passed"
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@results"
+          },
+          {
+            "name": "@filter"
+          }
+        ]
+      }
+    ],
+    "tags": []
+  }
+]

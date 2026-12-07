@@ -1,0 +1,35 @@
+name: TUI framework validation
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  compile-and-validate-glue:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v6.3.0
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Compile and validate Cucumber glue without a device
+        run: |
+          set -o pipefail
+          mvn -B -ntp -s .mvn/tui-settings.xml clean test -Dcucumber.execution.dry-run=true | tee ci-validation.log
+      - name: Upload dry-run reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: tui-dry-run
+          path: |
+            ci-validation.log
+            target/cucumber/
+            target/surefire-reports/

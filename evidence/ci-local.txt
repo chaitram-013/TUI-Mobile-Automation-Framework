@@ -1,0 +1,14 @@
+Local CI-equivalent validation on macOS, Maven offline. GitHub Actions has not run. Appium and ADB were not contacted.
+
+[INFO] Compiling 12 source files with javac [debug release 21] to target/test-classes
+[INFO] Running com.tui.qa.runner.AssessmentTest
+Scenario: Empty submission shows all required-field errors # classpath:features/assessment.feature:4
+Scenario: Password visibility toggles without changing the value # classpath:features/assessment.feature:10
+Scenario: Cancel discards a date and Confirm saves it          # classpath:features/assessment.feature:20
+Scenario: Completed form opens results and Back restores entered values # classpath:features/assessment.feature:30
+Scenario: Results tabs change the displayed offers         # classpath:features/assessment.feature:38
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.471 s -- in com.tui.qa.runner.AssessmentTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS
+
+Cucumber HTML, Cucumber JSON and TestNG XML were generated in the local dry run.
