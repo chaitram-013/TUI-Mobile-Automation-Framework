@@ -1,8 +1,8 @@
 package com.tui.qa.pages;
 
 import com.tui.qa.driver.Drivers;
-import java.util.Map;
 import java.util.Locale;
+import java.util.Map;
 import org.openqa.selenium.By;
 
 public final class ResultsPage extends MobilePage {
@@ -27,14 +27,14 @@ public final class ResultsPage extends MobilePage {
     }
 
     public void scrollDown() {
-        var list = visible(resource("search_result_content_screen_root")).getRect();
-        int sideInset = list.getWidth() / 20;
-        int topInset = list.getHeight() / 40;
-        int bottomInset = list.getHeight() / 16;
+        var listBounds = visible(resource("search_result_content_screen_root")).getRect();
+        int sideInset = listBounds.getWidth() / 20;
+        int topInset = listBounds.getHeight() / 40;
+        int bottomInset = listBounds.getHeight() / 16;
         Drivers.current().executeScript("mobile: scrollGesture", Map.of(
-                "left", list.getX() + sideInset, "top", list.getY() + topInset,
-                "width", list.getWidth() - 2 * sideInset,
-                "height", list.getHeight() - topInset - bottomInset,
+                "left", listBounds.getX() + sideInset, "top", listBounds.getY() + topInset,
+                "width", listBounds.getWidth() - 2 * sideInset,
+                "height", listBounds.getHeight() - topInset - bottomInset,
                 "direction", "down", "percent", 0.85));
     }
 
